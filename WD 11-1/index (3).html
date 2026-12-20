@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Гузова Алиса Владимировна</title>
+    <link rel="stylesheet" href="style.css?v=3"> <!--подключает внешний файл style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигация (шапка сайта) -->
+    <header class="header">
+        <div class="logo">Алиса</div>
+
+        <!-- Кнопка-бургер (для телефонов) -->
+        <div class="burger" id="burger" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#about" class="nav-link">Обо мне</a>
+            <a href="#achievements" class="nav-link">Достижения</a>
+            <a href="#technologies" class="nav-link">Технологии</a>
+            <a href="#feedback" class="nav-link">Отзыв</a>
+            <a href="labs.html" class="nav-link">Лабораторные</a>
+        </nav>
+    </header>
+
+    <!-- Декоративные пятна на фоне -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- СЕКЦИЯ 1: ОБО МНЕ -->
+    <section class="hero" id="about">
+
+        <img src="star.png" alt="" class="hero-star" aria-hidden="true">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hello">Привет! Я</span>
+                    Гузова Алиса
+                    <span class="role">веб-разработчик</span>
+                </h1>
+                <h2 class="hero-subtitle"><span class="highlight">Создаю современные</span><br>веб-приложения</h2>
+                <p class="hero-desc">
+                    Более 3 лет помогаю бизнесу запускать сайты и веб-сервисы.
+                    Специализируюсь на HTML, CSS, JavaScript и адаптивной вёрстке.
+                </p>
+                <ul class="chips">
+                    <li>3+ года опыта</li>
+                    <li>Адаптивная вёрстка</li>
+                    <li>React</li>
+                </ul>
+                <a href="mailto:alisa@example.com" class="btn-image">
+                    <span>Связаться со мной</span>
+                </a>
+            </div>
+
+            <div class="hero-photo">
+                <img src="myphoto.png" alt="Фото Алисы Гузовой" class="avatar">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 2: МОИ ДОСТИЖЕНИЯ -->
+    <section class="achievements" id="achievements">
+
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="ring"></div>
+        <svg class="spark spark-1" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+        <svg class="spark spark-2" viewBox="0 0 24 24" aria-hidden="true"><path fill="#c4a4ff" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+        <svg class="spark spark-3" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff7edb" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+
+        <div class="achievements-container">
+
+            <h2 class="achievements-title"><span>Мои достижения</span></h2>
+
+            <div class="cards-wrapper">
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Разработка" loading="lazy">
+                        <span class="card-tag">Проект</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Первый коммерческий проект</h3>
+                        <p>Успешно завершила разработку лендинга для клиента. Сайт приносит стабильно высокий трафик.</p>
+                        <div class="card-more">Сайт адаптирован под телефоны и планшеты, оптимизирован по скорости загрузки и протестирован в основных браузерах.</div>
+                        <a href="#" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Курсы" loading="lazy">
+                        <span class="card-tag">Обучение</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Окончила курсы по веб-разработке</h3>
+                        <p>Освоила HTML, CSS, JavaScript и React. Получила сертификат с отличием.</p>
+                        <div class="card-more">В рамках курса сделала несколько учебных проектов и защитила итоговую работу — интерактивное веб-приложение.</div>
+                        <a href="#" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Код" loading="lazy">
+                        <span class="card-tag">Практика</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Более 100 часов практики</h3>
+                        <p>Написала множество учебных и личных проектов, отрабатывая навыки чистой вёрстки.</p>
+                        <div class="card-more">Среди проектов: сайт-портфолио, интернет-магазин, лендинг и небольшая игра на JavaScript.</div>
+                        <a href="#" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 3: ТЕХНОЛОГИИ -->
+    <section class="technologies" id="technologies">
+
+        <img src="star.png" alt="" class="tech-star-bg" aria-hidden="true">
+        <img src="arrow.png" alt="" class="tech-arrow-bg" aria-hidden="true">
+        <div class="deco-tech-blob"></div>
+
+        <img src="cat.png" alt="Кот за ноутбуком" class="tech-cat">
+
+        <div class="technologies-container">
+            <h2 class="technologies-title">Мои технологии</h2>
+
+            <!-- Кнопки фильтра (jQuery) -->
+            <div class="filters">
+                <button type="button" class="filter-btn active" data-filter="all">Все</button>
+                <button type="button" class="filter-btn" data-filter="code">Языки</button>
+                <button type="button" class="filter-btn" data-filter="tools">Инструменты</button>
+            </div>
+
+            <div class="tech-grid">
+
+                <div class="tech-card" data-cat="code">
+                    <div class="tech-icon">⚡</div>
+                    <h3>HTML5</h3>
+                    <p>Семантическая верстка, доступность и создание каркаса для любых проектов.</p>
+                </div>
+
+                <div class="tech-card" data-cat="code">
+                    <div class="tech-icon">🎨</div>
+                    <h3>CSS3</h3>
+                    <p>Flexbox, Grid, анимации и современный дизайн. Делаю сайты живыми.</p>
+                </div>
+
+                <div class="tech-card" data-cat="code">
+                    <div class="tech-icon">🟨</div>
+                    <h3>JavaScript</h3>
+                    <p>Интерактивность, работа с DOM и создание логики для веб-приложений.</p>
+                </div>
+
+                <div class="tech-card" data-cat="tools">
+                    <div class="tech-icon">✏️</div>
+                    <h3>Figma</h3>
+                    <p>Дизайн интерфейсов, прототипирование и подготовка макетов к верстке.</p>
+                </div>
+
+                <div class="tech-card" data-cat="tools">
+                    <div class="tech-icon">🚀</div>
+                    <h3>Git & GitHub</h3>
+                    <p>Контроль версий, совместная работа и публикация проектов на GitHub Pages.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 4: ОБРАТНАЯ СВЯЗЬ (Forminit, бывший getform.io) -->
+    <section class="feedback" id="feedback">
+
+        <div class="fb-glow"></div>
+        <svg class="spark fb-spark-1" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+        <svg class="spark fb-spark-2" viewBox="0 0 24 24" aria-hidden="true"><path fill="#a29bfe" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+
+        <div class="feedback-container">
+
+            <h2 class="achievements-title"><span>Ваш отзыв</span></h2>
+
+            <p class="feedback-lead">Оставьте <span class="mark">отзыв</span> о моём портфолио<br>или напишите по <span class="mark">сотрудничеству</span></p>
+
+            <!-- НЕ МЕНЯЙТЕ: action, атрибуты name="fi-..." и data-feedback-*. Остальное (class, стили) можно менять. -->
+            <form class="feedback-form" id="feedbackForm" data-feedback-form action="https://forminit.com/f/jepkk825j3f" method="POST">
+
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="fi-sender-fullName" required maxlength="60" autocomplete="name">
+                </div>
+
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="fi-sender-email" required autocomplete="email">
+                </div>
+
+                <div class="field">
+                    <label for="message">Отзыв / сообщение</label>
+                    <textarea id="message" name="fi-text-message" rows="5" required maxlength="1000"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn" data-feedback-submit>Отправить</button>
+                <p class="form-status" data-feedback-status role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">© 2026 Гузова Алиса Владимировна</footer>
+
+    <!-- Кнопка «Наверх» -->
+    <button type="button" class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+    <!-- 1. Сначала библиотека jQuery (CDN), 2. потом наш скрипт -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Если основной CDN недоступен — пробуем запасной, затем локальный файл jquery-3.7.1.min.js -->
+    <script>window.jQuery || document.write('<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"><\/script>')</script>
+    <script>window.jQuery || document.write('<script src="jquery-3.7.1.min.js"><\/script>')</script>
+    <script src="script.js?v=3"></script>
+
+</body>
+</html>

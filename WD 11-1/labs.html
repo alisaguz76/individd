@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторные работы — Гузова Алиса</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 (CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Наши стили в палитре портфолио (подключаются ПОСЛЕ Bootstrap) -->
+    <link rel="stylesheet" href="labs.css">
+</head>
+<!-- data-bs-spy: ScrollSpy подсвечивает в меню раздел, который сейчас на экране -->
+<body data-bs-spy="scroll" data-bs-target="#siteNav" data-bs-root-margin="-40% 0px -55% 0px" data-bs-smooth-scroll="true" tabindex="0">
+
+    <!-- ===== 3. АДАПТИВНОЕ НАВИГАЦИОННОЕ МЕНЮ (Navbar) ===== -->
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="siteNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Алиса</a>
+
+            <!-- Кнопка-«бургер»: на экранах меньше lg раскрывает меню -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Портфолио</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#works">Работы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#controls">Элементы управления</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Лабораторные</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Лаб. №7 — адаптивность на JS</a></li>
+                            <li><a class="dropdown-item" href="lab10/lab10.html">Лаб. №10 — jQuery</a></li>
+                            <li><a class="dropdown-item" href="lab11/lab11.html">Лаб. №11 — сетка Bootstrap</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="index.html#feedback">Форма обратной связи</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a class="btn btn-primary" href="index.html#feedback">Оставить отзыв</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero container text-center">
+        <h1 class="section-pill"><span>Мои лабораторные работы</span></h1>
+        <p class="lead mt-4 mx-auto" style="max-width: 640px;">
+            Все выполненные работы в одном месте: листайте карусель, открывайте нужный сайт
+            и смотрите, какие элементы Bootstrap я освоила.
+        </p>
+    </header>
+
+    <main class="container pb-5">
+
+        <!-- ===== 1. КАРУСЕЛЬ С ВЫПОЛНЕННЫМИ РАБОТАМИ ===== -->
+        <section id="works" class="mb-5">
+            <div class="works">
+                <div id="worksCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+
+                    <!-- Индикаторы (точки внизу) -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="3" aria-label="Слайд 4"></button>
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="4" aria-label="Слайд 5"></button>
+                        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="5" aria-label="Слайд 6"></button>
+                    </div>
+
+                    <!-- Слайды. Ссылки (href) замените на адреса ваших сайтов, если они лежат на Netlify -->
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">🎨</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">HTML + CSS</span>
+                                    <h2 class="h3">Сайт-портфолио</h2>
+                                    <p>Вёрстка секций «Обо мне», «Достижения» и «Технологии»: Flexbox, Grid, анимации, стеклянные кнопки и фиолетовая палитра.</p>
+                                    <a href="index.html" class="btn btn-light">Открыть сайт</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">📱</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">Лабораторная №7 · JavaScript</span>
+                                    <h2 class="h3">Адаптивность через JS</h2>
+                                    <p>Функция отслеживает ширину окна (<code>resize</code>) и на телефонах прячет тяжёлые декоративные картинки, а на компьютере возвращает их на место.</p>
+                                    <a href="index.html" class="btn btn-light">Открыть сайт</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">✉️</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">Формы · Forminit (бывший Getform)</span>
+                                    <h2 class="h3">Форма обратной связи</h2>
+                                    <p>Отзывы отправляются в сервис через <code>fetch</code> без перезагрузки страницы, с проверкой полей и сообщением об успехе или ошибке.</p>
+                                    <a href="index.html#feedback" class="btn btn-light">Открыть форму</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">⚡</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">Лабораторная №10 · jQuery</span>
+                                    <h2 class="h3">Работа с jQuery</h2>
+                                    <p>Список дел с раскраской и добавлением пунктов, форма с проверкой поля при потере фокуса и приветствием. На портфолио: плавная прокрутка, «Наверх», раскрытие карточек и фильтр.</p>
+                                    <a href="lab10/lab10.html" class="btn btn-light">Открыть сайт</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">🧱</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">Лабораторная №11 · Bootstrap</span>
+                                    <h2 class="h3">Адаптивная сетка</h2>
+                                    <p>Секция из четырёх блоков: на xl — 8 + 4 колонки и вложенная сетка постов 2×2, на md — всё в 12 колонок, на телефоне баннер уходит наверх через <code>order-*</code>.</p>
+                                    <a href="lab11/lab11.html" class="btn btn-light">Открыть сайт</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row align-items-center g-4">
+                                <div class="col-12 col-md-4 text-center lab-icon">🧭</div>
+                                <div class="col-12 col-md-8">
+                                    <span class="badge text-bg-light mb-2">Лабораторная №11 · дополнительное задание</span>
+                                    <h2 class="h3">Эта страница</h2>
+                                    <p>Карусель работ, адаптивное меню Navbar и набор элементов управления Bootstrap: кнопки, формы, вкладки, аккордеон, модальное окно.</p>
+                                    <a href="#controls" class="btn btn-light">К элементам управления</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Кнопки «назад» и «вперёд» -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#worksCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Назад</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#worksCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Вперёд</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 2. ЭЛЕМЕНТЫ УПРАВЛЕНИЯ BOOTSTRAP ===== -->
+        <section id="controls">
+            <h2 class="section-pill text-center mb-5"><span>Элементы управления</span></h2>
+
+            <div class="row g-4">
+
+                <!-- Кнопки -->
+                <div class="col-12 col-lg-6">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="h5 mb-3">Кнопки</h3>
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <button type="button" class="btn btn-primary">Основная</button>
+                            <button type="button" class="btn btn-outline-primary">Контурная</button>
+                            <button type="button" class="btn btn-dark">Тёмная</button>
+                            <button type="button" class="btn btn-light">Светлая</button>
+                            <button type="button" class="btn btn-primary" disabled>Недоступна</button>
+                        </div>
+                        <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                            <button type="button" class="btn btn-primary btn-lg">Большая</button>
+                            <button type="button" class="btn btn-primary">Обычная</button>
+                            <button type="button" class="btn btn-primary btn-sm">Маленькая</button>
+                        </div>
+                        <div class="btn-group" role="group" aria-label="Группа кнопок">
+                            <button type="button" class="btn btn-outline-primary active">Слева</button>
+                            <button type="button" class="btn btn-outline-primary">По центру</button>
+                            <button type="button" class="btn btn-outline-primary">Справа</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Выпадающее меню, значки, подсказка, прогресс -->
+                <div class="col-12 col-lg-6">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="h5 mb-3">Меню, значки, подсказки, прогресс</h3>
+                        <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                            <div class="dropdown">
+                                <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Выпадающее меню</button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#works">Карусель работ</a></li>
+                                    <li><a class="dropdown-item" href="index.html">Портфолио</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="index.html#feedback">Оставить отзыв</a></li>
+                                </ul>
+                            </div>
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="tooltip" data-bs-placement="top" title="Это подсказка Bootstrap">Наведите курсор</button>
+                            <span class="badge text-bg-primary">Новое</span>
+                            <span class="badge rounded-pill text-bg-success">Готово</span>
+                            <span class="badge rounded-pill text-bg-warning">В работе</span>
+                        </div>
+                        <p class="small mb-1">Выполнено лабораторных: 75%</p>
+                        <div class="progress mb-3" role="progressbar" aria-label="Прогресс" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+                        </div>
+                        <div class="alert alert-primary alert-dismissible fade show mb-0" role="alert">
+                            Это закрываемое уведомление.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Закрыть"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Элементы форм -->
+                <div class="col-12 col-lg-6">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="h5 mb-3">Элементы форм</h3>
+                        <div class="mb-3">
+                            <label for="demoName" class="form-label">Текстовое поле</label>
+                            <input type="text" class="form-control" id="demoName" placeholder="Ваше имя">
+                        </div>
+                        <div class="mb-3">
+                            <label for="demoSelect" class="form-label">Выпадающий список</label>
+                            <select class="form-select" id="demoSelect">
+                                <option selected>Выберите лабораторную</option>
+                                <option>№7 — адаптивность на JS</option>
+                                <option>№10 — jQuery</option>
+                                <option>№11 — Bootstrap</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="demoText" class="form-label">Многострочное поле</label>
+                            <textarea class="form-control" id="demoText" rows="2" placeholder="Комментарий"></textarea>
+                        </div>
+                        <div class="d-flex flex-wrap gap-4 mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="demoCheck" checked>
+                                <label class="form-check-label" for="demoCheck">Флажок</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="demoRadio" id="demoRadio1" checked>
+                                <label class="form-check-label" for="demoRadio1">Вариант 1</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="demoRadio" id="demoRadio2">
+                                <label class="form-check-label" for="demoRadio2">Вариант 2</label>
+                            </div>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" id="demoSwitch" checked>
+                                <label class="form-check-label" for="demoSwitch">Переключатель</label>
+                            </div>
+                        </div>
+                        <label for="demoRange" class="form-label">Ползунок</label>
+                        <input type="range" class="form-range" id="demoRange" min="0" max="100" value="60">
+                    </div>
+                </div>
+
+                <!-- Вкладки + аккордеон -->
+                <div class="col-12 col-lg-6">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="h5 mb-3">Вкладки</h3>
+                        <ul class="nav nav-tabs" id="demoTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="tab-html" data-bs-toggle="tab" data-bs-target="#pane-html" type="button" role="tab" aria-controls="pane-html" aria-selected="true">HTML</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="tab-css" data-bs-toggle="tab" data-bs-target="#pane-css" type="button" role="tab" aria-controls="pane-css" aria-selected="false">CSS</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="tab-js" data-bs-toggle="tab" data-bs-target="#pane-js" type="button" role="tab" aria-controls="pane-js" aria-selected="false">JS</button>
+                            </li>
+                        </ul>
+                        <div class="tab-content pt-3 mb-4">
+                            <div class="tab-pane fade show active" id="pane-html" role="tabpanel" aria-labelledby="tab-html" tabindex="0">Семантическая вёрстка: секции, заголовки, формы и доступность.</div>
+                            <div class="tab-pane fade" id="pane-css" role="tabpanel" aria-labelledby="tab-css" tabindex="0">Flexbox, Grid, анимации и адаптивность через медиазапросы.</div>
+                            <div class="tab-pane fade" id="pane-js" role="tabpanel" aria-labelledby="tab-js" tabindex="0">События, работа с DOM, jQuery и отправка форм через fetch.</div>
+                        </div>
+
+                        <h3 class="h5 mb-3">Аккордеон</h3>
+                        <div class="accordion" id="demoAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#acc1" aria-expanded="true" aria-controls="acc1">Что такое Grid в Bootstrap?</button>
+                                </h2>
+                                <div id="acc1" class="accordion-collapse collapse show" data-bs-parent="#demoAccordion">
+                                    <div class="accordion-body">Сетка из 12 колонок, которая перестраивается на разных экранах.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc2" aria-expanded="false" aria-controls="acc2">Зачем нужны классы order-*?</button>
+                                </h2>
+                                <div id="acc2" class="accordion-collapse collapse" data-bs-parent="#demoAccordion">
+                                    <div class="accordion-body">Они меняют порядок блоков на экране без изменения HTML.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Модальное окно -->
+                <div class="col-12">
+                    <div class="glass-card p-4 text-center">
+                        <h3 class="h5 mb-3">Модальное окно</h3>
+                        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#labModal">Открыть модальное окно</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer text-center py-3">© 2026 Гузова Алиса Владимировна · <a href="index.html">Вернуться к портфолио</a></footer>
+
+    <!-- Модальное окно (скрыто, открывается кнопкой выше) -->
+    <div class="modal fade" id="labModal" tabindex="-1" aria-labelledby="labModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="labModalTitle">Модальное окно Bootstrap</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">
+                    Такое окно открывается без единой строчки собственного JavaScript — достаточно атрибутов
+                    <code>data-bs-toggle</code> и <code>data-bs-target</code>.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Закрыть</button>
+                    <a href="index.html#feedback" class="btn btn-primary">Оставить отзыв</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 (JS) — нужен для Navbar, карусели, меню, вкладок, аккордеона и модального окна -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Подсказки (tooltip) в Bootstrap нужно включить вручную
+        document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+            new bootstrap.Tooltip(el);
+        });
+    </script>
+</body>
+</html>
